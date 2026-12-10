@@ -20,13 +20,13 @@ msgstr ""
 #. odoo-python
 #: code:addons/base_tier_validation/models/tier_validation.py:0
 msgid "%(icon)s Pending validation by %(todo_by)s"
-msgstr ""
+msgstr "%(icon)s Validación pendiente por %(todo_by)s"
 
 #. module: base_tier_validation
 #. odoo-python
 #: code:addons/base_tier_validation/models/tier_validation.py:0
 msgid "%(icon)s This %(model_name)s needs to be validated"
-msgstr ""
+msgstr "%(icon)s Este %(model_name)s debe validarse"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_label
@@ -323,7 +323,7 @@ msgstr "Campos"
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__exclude_requester
 msgid "Four-eyes Principle"
-msgstr ""
+msgstr "Principio de los cuatro ojos"
 
 #. module: base_tier_validation
 #. odoo-python
@@ -879,7 +879,7 @@ msgid ""
 "in the same group as the configured reviewers can auto-validate their own "
 "request. Only meaningful for review_type='group'; the form hides this field "
 "for the other review types."
-msgstr ""
+msgstr "Si se activa, el usuario que solicitó la validación se excluye de los revisores de este nivel. Cualquier otro miembro del grupo configurado puede validar, excepto el propio solicitante. Sin esta opción, un solicitante que pertenezca al mismo grupo que los revisores configurados puede validar su propia solicitud. Solo aplica para review_type='group'; el formulario oculta este campo para los demás tipos de revisión."
 
 #. module: base_tier_validation
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__account_move__validation_status__no
