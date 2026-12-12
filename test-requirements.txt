@@ -1,0 +1,1 @@
+odoo-addon-purchase_request @ git+https://github.com/Jarsa/purchase-workflow.git@20.0#subdirectory=purchase_request
